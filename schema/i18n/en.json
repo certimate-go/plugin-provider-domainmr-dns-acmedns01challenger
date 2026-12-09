@@ -1,0 +1,7 @@
+{
+  "plugin.domainmr-dns.name": "Domain.MR",
+  "plugin.domainmr-dns.description": "ACME DNS-01 via Domain.MR.",
+  "plugin.domainmr-dns.access.login": "Login",
+  "plugin.domainmr-dns.access.password": "Password",
+  "plugin.domainmr-dns.config.httpTimeout": "API request timeout in seconds"
+}

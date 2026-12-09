@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "domainmr-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "login",
+        "valueType": "text",
+        "labelKey": "plugin.domainmr-dns.access.login"
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.domainmr-dns.access.password",
+        "secret": true
+      }
+    ]
+  }
+}

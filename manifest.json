@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "domainmr-dns",
+  "access_provider_type": "domainmr-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "domainmr-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.domainmr-dns.name",
+  "description": "ACME DNS-01 via Domain.MR."
+}

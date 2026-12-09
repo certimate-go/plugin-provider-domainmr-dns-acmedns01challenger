@@ -1,0 +1,7 @@
+{
+  "plugin.domainmr-dns.name": "Domain.MR",
+  "plugin.domainmr-dns.description": "通过 Domain.MR 完成 ACME DNS-01 验证。",
+  "plugin.domainmr-dns.access.login": "登录名",
+  "plugin.domainmr-dns.access.password": "密码",
+  "plugin.domainmr-dns.config.httpTimeout": "HTTP 超时"
+}
